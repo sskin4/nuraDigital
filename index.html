@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nura Digital</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 3px 15px rgba(0,0,0,0.08);
+}
+
+
+.logo{
+    font-size:25px;
+    font-weight:700;
+    color:#4f46e5;
+}
+
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+
+nav ul li a{
+    text-decoration:none;
+    color:#334155;
+    font-weight:500;
+}
+
+
+nav ul li a:hover{
+    color:#4f46e5;
+}
+
+
+/* HERO */
+
+.hero{
+
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:50px 8%;
+
+    background:linear-gradient(
+        135deg,
+        #eef2ff,
+        #ffffff
+    );
+}
+
+
+.hero-text{
+    width:50%;
+}
+
+
+.hero-text h1{
+
+    font-size:50px;
+    line-height:1.2;
+}
+
+
+.hero-text h1 span{
+    color:#4f46e5;
+}
+
+
+.hero-text p{
+
+    margin:20px 0;
+    font-size:18px;
+    color:#64748b;
+}
+
+
+.btn{
+
+    display:inline-block;
+    padding:14px 30px;
+    background:#4f46e5;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    margin-right:10px;
+}
+
+
+.btn:hover{
+    background:#3730a3;
+}
+
+
+.hero-image{
+
+    width:40%;
+    text-align:center;
+}
+
+
+.hero-image i{
+
+    font-size:220px;
+    color:#6366f1;
+
+}
+
+
+/* SECTION */
+
+section{
+
+    padding:80px 8%;
+
+}
+
+
+.title{
+
+    text-align:center;
+    margin-bottom:50px;
+}
+
+
+.title h2{
+
+    font-size:35px;
+    color:#4f46e5;
+
+}
+
+
+
+/* SERVICES */
+
+
+.cards{
+
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+}
+
+
+.card{
+
+    background:white;
+    padding:35px;
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+
+    transition:.3s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.card i{
+
+    font-size:45px;
+    color:#4f46e5;
+    margin-bottom:20px;
+
+}
+
+
+.card h3{
+
+    margin-bottom:15px;
+
+}
+
+
+/* ABOUT */
+
+.about{
+
+    background:#4f46e5;
+    color:white;
+    text-align:center;
+
+}
+
+
+.about h2{
+
+    color:white;
+
+}
+
+
+.about p{
+
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+
+}
+
+
+
+/* PORTFOLIO */
+
+
+.portfolio{
+
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+}
+
+
+.project{
+
+    height:200px;
+    background:#e0e7ff;
+    border-radius:20px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:20px;
+    font-weight:600;
+
+    color:#3730a3;
+
+}
+
+
+
+/* PRICING */
+
+
+.price-card{
+
+    background:white;
+    padding:35px;
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,.08);
+
+}
+
+
+.price-card h3{
+
+    color:#4f46e5;
+
+}
+
+
+.price{
+
+    font-size:40px;
+    font-weight:bold;
+    margin:20px;
+
+}
+
+
+.price-card ul{
+
+    list-style:none;
+    line-height:2;
+
+}
+
+
+
+/* CONTACT */
+
+
+.contact{
+
+    text-align:center;
+
+}
+
+
+.contact a{
+
+    color:#4f46e5;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+
+
+/* FOOTER */
+
+
+footer{
+
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+
+}
+
+
+
+/* WHATSAPP */
+
+
+.whatsapp{
+
+    position:fixed;
+    right:25px;
+    bottom:25px;
+
+    background:#25D366;
+    color:white;
+
+    width:60px;
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:30px;
+
+}
+
+
+@media(max-width:800px){
+
+.hero{
+
+    flex-direction:column;
+
+}
+
+
+.hero-text,
+.hero-image{
+
+    width:100%;
+    text-align:center;
+
+}
+
+
+.hero-text h1{
+
+    font-size:35px;
+
+}
+
+
+nav ul{
+
+    display:none;
+
+}
+
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<div class="logo">
+Nura Digital
+</div>
+
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+
+
+<!-- HERO -->
+
+
+<section class="hero" id="home">
+
+
+<div class="hero-text">
+
+<h1>
+Grow Your Business
+<span>Online</span>
+</h1>
+
+
+<p>
+Affordable digital solutions including website development,
+creative design, virtual assistant and online services.
+</p>
+
+
+<a class="btn" href="#contact">
+Hire Me
+</a>
+
+
+<a class="btn" href="#portfolio">
+Portfolio
+</a>
+
+
+</div>
+
+
+
+<div class="hero-image">
+
+<i class="fa-solid fa-laptop-code"></i>
+
+</div>
+
+
+</section>
+
+
+
+
+
+<!-- SERVICES -->
+
+
+<section id="services">
+
+
+<div class="title">
+
+<h2>
+My Services
+</h2>
+
+</div>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<i class="fa-solid fa-code"></i>
+
+<h3>
+Website Development
+</h3>
+
+<p>
+Business website, portfolio website, landing page and responsive design.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-palette"></i>
+
+<h3>
+Digital Design
+</h3>
+
+<p>
+Logo, poster, banner, menu design and social media content.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<h3>
+Virtual Assistant
+</h3>
+
+<p>
+Data entry, email management, research and administrative support.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-file"></i>
+
+<h3>
+Resume Design
+</h3>
+
+<p>
+Professional CV, ATS resume and LinkedIn improvement.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section class="about">
+
+
+<h2>
+Why Choose Me?
+</h2>
+
+
+<br>
+
+
+<p>
+
+I help individuals and small businesses build their online presence
+with affordable, creative and practical digital solutions.
+My goal is to deliver quality work with fast communication and reliable support.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- PORTFOLIO -->
+
+
+<section id="portfolio">
+
+
+<div class="title">
+
+<h2>
+My Portfolio
+</h2>
+
+</div>
+
+
+
+<div class="portfolio">
+
+
+<!--<div class="project">
+Website Project
+</div>-->
+
+<a href="website_design.html" class="project">
+    Website Design
+</a>
+
+<!--<div class="project">
+Poster Design
+</div>-->
+
+<a href="poster_design.html" class="project">
+    Poster Design
+</a>
+
+<a href="logo_design.html" class="project">
+    Logo Design
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- PRICING -->
+
+<!--
+<section id="pricing">
+
+
+<div class="title">
+
+<h2>
+Pricing Package
+</h2>
+
+</div>
+
+
+
+<div class="cards">
+
+
+<div class="price-card">
+
+<h3>
+Starter
+</h3>
+
+
+<div class="price">
+RM50
+</div>
+
+
+<ul>
+
+<li>Simple Design</li>
+<li>1 Page</li>
+<li>Basic Support</li>
+
+</ul>
+
+
+</div>
+
+
+
+
+
+<div class="price-card">
+
+<h3>
+Professional
+</h3>
+
+
+<div class="price">
+RM150
+</div>
+
+
+<ul>
+
+<li>Multi Page Website</li>
+<li>Responsive Design</li>
+<li>Contact Form</li>
+
+</ul>
+
+
+</div>
+
+
+
+
+
+<div class="price-card">
+
+<h3>
+Business
+</h3>
+
+
+<div class="price">
+RM300
+</div>
+
+
+<ul>
+
+<li>Premium Design</li>
+<li>Full Support</li>
+<li>Custom Features</li>
+
+</ul>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+-->
+
+
+
+
+
+<!-- CONTACT -->
+
+
+<section id="contact" class="contact">
+
+
+<h2>
+Let's Work Together
+</h2>
+
+
+<br>
+
+
+<p>
+Email:
+<a href="#">
+nurul.work@gmail.com
+</a>
+</p>
+
+
+<p>
+WhatsApp:
+<a href="#">
++60 17-496 3127
+</a>
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+© 2026 Nura Digital | All Rights Reserved
+
+</footer>
+
+
+
+
+<a class="whatsapp" href="#">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Poster Design | Nurul Digital Studio</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    background:#f8fafc;
+    padding:40px 8%;
+
+}
+
+
+.header{
+
+    text-align:center;
+    margin-bottom:50px;
+
+}
+
+
+.header h1{
+
+    color:#4f46e5;
+    font-size:40px;
+
+}
+
+
+.header p{
+
+    color:#64748b;
+    margin-top:10px;
+
+}
+
+
+
+/* GALLERY */
+
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+.poster{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.1);
+
+    transition:.3s;
+
+}
+
+
+
+.poster:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.poster img{
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+
+}
+
+
+
+.poster h3{
+
+    text-align:center;
+
+    padding:20px;
+
+    color:#334155;
+
+}
+
+
+
+/* BACK BUTTON */
+
+
+.back{
+
+    display:inline-block;
+
+    margin-bottom:30px;
+
+    text-decoration:none;
+
+    background:#4f46e5;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+}
+
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<a href="index.html" class="back">
+← Back Home
+</a>
+
+
+
+<div class="header">
+
+
+<h1>
+Poster Design Portfolio
+</h1>
+
+
+<p>
+Creative posters designed for businesses, events and social media.
+</p>
+
+
+</div>
+
+
+
+
+<div class="gallery">
+
+
+
+<div class="poster">
+
+<img src="images/poster1.jpg">
+
+<h3>
+Food Promotion Poster
+</h3>
+
+</div>
+
+
+
+
+<div class="poster">
+
+<img src="images/poster2.jpg">
+
+<h3>
+Business Advertisement
+</h3>
+
+</div>
+
+
+
+
+<div class="poster">
+
+<img src="images/poster3.jpg">
+
+<h3>
+Social Media Poster
+</h3>
+
+</div>
+
+
+
+
+<div class="poster">
+
+<img src="images/poster4.jpg">
+
+<h3>
+Event Poster
+</h3>
+
+</div>
+
+
+
+
+</div>
+
+
+
+</body>
+
+
+</html>
